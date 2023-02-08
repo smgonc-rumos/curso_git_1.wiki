@@ -6,4 +6,4 @@ Welcome to the curso_git_1 wiki!
 
 ## Secção de funcionalidades
 
-[Funcionalidade 1](https://www.google.com)
+Funcionalidade 1
