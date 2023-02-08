@@ -1,0 +1,1 @@
+Descrição da funcionalidade checkout
